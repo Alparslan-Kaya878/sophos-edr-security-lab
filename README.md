@@ -177,6 +177,12 @@ I also gained experience in validating security policies through controlled test
 
 The project strengthened my understanding of endpoint security workflows relevant to Security Operations Center (SOC) environments and Cybersecurity Consulting.
 
+## Project Report
+
+The original project report provides additional details about the project objectives, implementation, security tests, and documented results.
+
+[View the full Sophos EDR project report (PDF)](Sophos_EDR_Project_Report.pdf)
+
 ## Security and Privacy
 
 All activities were performed exclusively within an authorized cybersecurity training laboratory.
@@ -191,3 +197,6 @@ Cybersecurity | Security Operations | IT Security
 
 - [LinkedIn](https://www.linkedin.com/in/alparslan-kaya-cyber-security-engineer/)
 - [GitHub Portfolio](https://github.com/Alparslan-Kaya878)
+
+ 
+
